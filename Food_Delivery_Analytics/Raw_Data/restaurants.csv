@@ -1,0 +1,201 @@
+restaurant_id,restaurant_name,city,cuisine_type
+1502,Raju-Chaudhry,Surat,North Indian
+2587,Andra-Vig,Bangalore,Mexican
+2654,Sunder-Krishnamurthy,Pune,Bakery
+1056,Biswas Inc,Chandigarh,South Indian
+706,Biswas LLC,Chandigarh,South Indian
+107,Rege LLC,Thiruvananthapuram,Mexican
+590,"Raman, Doctor and Dutt",Pune,Bakery
+2469,"Shah, Vohra and Tiwari",Hyderabad,Mughlai
+2414,Shanker-Chokshi,Thiruvananthapuram,Italian
+1601,Kapadia-Ramanathan,Chennai,Japanese
+2465,Doctor LLC,Bangalore,Fast Food
+229,Tiwari-Bhakta,Thiruvananthapuram,Mexican
+916,Bhardwaj PLC,Delhi,North Indian
+795,Chanda-Sahni,Patna,North Indian
+3022,"Gupta, Kurian and Swaminathan",Surat,Fast Food
+3544,Srivastava-Rastogi,Thiruvananthapuram,Japanese
+1074,Lall-Deshmukh,Ranchi,Mexican
+3352,Kari PLC,Pune,Chinese
+1745,"Khare, Chander and Johal",Bangalore,Japanese
+1085,Dyal-Krishna,Lucknow,South Indian
+927,Vora-Hari,Pune,Mughlai
+3050,"Swaminathan, Sule and Ravi",Vadodara,Fast Food
+1118,"Ramanathan, Balan and Deshmukh",Chennai,Japanese
+643,Gulati-Chaudhary,Surat,Mexican
+4768,"Ray, Dada and Sarraf",Bhopal,Fast Food
+502,Som-Khalsa,Lucknow,South Indian
+4067,"Dhillon, Chander and Deol",Mumbai,Mexican
+334,Ray and Sons,Surat,Japanese
+4685,"Dalal, Singhal and Mangal",Indore,Fast Food
+487,"Buch, Magar and Rastogi",Kolkata,Italian
+1963,Dasgupta-Reddy,Ahmedabad,Fast Food
+394,Gola Inc,Hyderabad,Italian
+4843,Gokhale Ltd,Kolkata,Mexican
+4867,Char-Thakkar,Ahmedabad,Fast Food
+1756,Borra-Konda,Nagpur,Japanese
+2516,"Bassi, Dash and Trivedi",Indore,Japanese
+3586,"Halder, Bumb and Doctor",Vadodara,Mughlai
+4316,Kata-Dora,Vadodara,Mughlai
+4967,Sen-Kuruvilla,Nagpur,Fast Food
+2100,"Gour, Bobal and Kadakia",Jaipur,Italian
+3600,Sachdeva LLC,Hyderabad,South Indian
+4122,Bedi-Iyer,Jaipur,Mexican
+30,"Kaur, Bhardwaj and Srinivasan",Mumbai,Bakery
+66,Kothari Inc,Pune,Fast Food
+839,Dhaliwal Group,Bangalore,Bakery
+3907,Uppal-Bhavsar,Ahmedabad,Bakery
+3774,"Anand, Dhillon and Dewan",Guwahati,Mughlai
+4636,Brahmbhatt-Taneja,Vadodara,Bakery
+3162,Kala LLC,Hyderabad,Chinese
+2660,Srinivas LLC,Ranchi,Mughlai
+4616,Brahmbhatt Ltd,Indore,Mughlai
+4629,Balay-Khanna,Indore,Japanese
+2452,"Choudhry, Warrior and Krishnan",Lucknow,South Indian
+2847,"Ramesh, Dada and Dada",Kolkata,Mexican
+1145,Sandal-Virk,Pune,Mexican
+3079,Bose PLC,Chandigarh,Bakery
+1104,Yogi-Baral,Delhi,Mexican
+169,"Bhattacharyya, Kamdar and Bera",Mumbai,Mughlai
+1671,Wadhwa-Bobal,Chennai,Mughlai
+2571,"Barman, Vasa and Thaman",Guwahati,Japanese
+2378,"Sethi, Brahmbhatt and Din",Patna,Bakery
+4396,Kara LLC,Lucknow,North Indian
+4258,"Chauhan, Kashyap and Joshi",Vadodara,South Indian
+3863,Gulati-Bala,Chandigarh,Italian
+24,"Gokhale, Korpal and Upadhyay",Delhi,Fast Food
+2634,Raja and Sons,Indore,North Indian
+3341,"Bora, Kapur and Bora",Guwahati,Japanese
+2216,"Dube, Jha and Jha",Patna,Chinese
+3683,Reddy Inc,Chennai,Mughlai
+4725,"Gopal, Babu and Sarin",Vadodara,Bakery
+1908,Sangha-Chad,Nagpur,Bakery
+85,Saha Inc,Kolkata,Chinese
+228,Bhasin-Doshi,Chandigarh,South Indian
+297,Ramakrishnan-Din,Bhopal,Fast Food
+1002,"Sachdev, Sur and Sengupta",Jaipur,South Indian
+2139,"Handa, Brahmbhatt and Khalsa",Vadodara,Mexican
+712,"Choudhary, Deo and Desai",Pune,Chinese
+2802,"Garg, Kunda and Kuruvilla",Guwahati,Bakery
+2528,"Gokhale, Madan and Tandon",Indore,Italian
+3753,Bahl Inc,Surat,North Indian
+3322,Iyer-Deo,Hyderabad,South Indian
+3182,Subramaniam LLC,Hyderabad,Italian
+4184,"Jhaveri, Bose and Sani",Chennai,Italian
+1616,Rajagopal-Hegde,Nagpur,Fast Food
+3025,Rattan-Vasa,Guwahati,Mughlai
+1414,Chana-Saha,Nagpur,North Indian
+764,Golla-Dora,Guwahati,North Indian
+656,Bhargava Inc,Kolkata,Italian
+4798,Mandal-Desai,Chandigarh,North Indian
+3850,Mangal PLC,Lucknow,Italian
+4154,"Vaidya, Sagar and Venkatesh",Bangalore,Mughlai
+469,"Das, Lata and Bora",Bangalore,Mughlai
+158,Walla-Kale,Bangalore,Bakery
+1296,Mann-Chokshi,Ranchi,Mughlai
+498,Mangat Group,Nagpur,Chinese
+4741,Saraf and Sons,Delhi,North Indian
+2941,"Gala, Suri and Gera",Bangalore,Mexican
+3457,Mangat and Sons,Mumbai,Japanese
+374,Bhagat and Sons,Pune,Italian
+80,"Bobal, Manda and Sachdev",Guwahati,North Indian
+1554,"Sane, Dass and Bobal",Ahmedabad,Chinese
+1670,"Tella, Chandra and Chander",Indore,South Indian
+2132,"Bahl, Gara and Balay",Jaipur,South Indian
+4440,Korpal-Suresh,Bangalore,Italian
+466,"Sidhu, Rajagopalan and Seth",Vadodara,Chinese
+249,"Kaur, Kata and Trivedi",Ranchi,Chinese
+932,Sama-Wadhwa,Guwahati,Japanese
+1336,Magar-Mangal,Pune,Mexican
+4525,Saha-Kota,Lucknow,North Indian
+1339,Arya-Swaminathan,Surat,Chinese
+1407,Comar LLC,Kolkata,Japanese
+1091,Rege and Sons,Vadodara,North Indian
+4210,"Dixit, Aggarwal and Ram",Nagpur,Italian
+743,"Rau, Cheema and Zacharia",Jaipur,Mexican
+2324,Sarraf Inc,Lucknow,Mexican
+3602,"Sahni, Hans and Anand",Thiruvananthapuram,North Indian
+2124,Bassi Inc,Pune,South Indian
+2095,Chad Inc,Hyderabad,South Indian
+241,Datta Group,Nagpur,Mexican
+2352,"Dugal, Khare and Srivastava",Pune,Mughlai
+1371,Barad and Sons,Vadodara,Fast Food
+1058,Sinha Group,Bangalore,Italian
+4817,"Dara, Andra and Banik",Nagpur,Fast Food
+200,Kunda Inc,Guwahati,Mughlai
+2281,Bhatia LLC,Mumbai,South Indian
+4750,"Hegde, Viswanathan and Dhingra",Kolkata,Mughlai
+2221,Malhotra-Goyal,Nagpur,North Indian
+4772,Soman-Chauhan,Thiruvananthapuram,Mexican
+2820,"De, Jaggi and Bala",Indore,Italian
+3151,Lad-Shan,Hyderabad,Mexican
+4257,Raman Ltd,Lucknow,South Indian
+3108,Cherian-Mangat,Bhopal,Fast Food
+1974,"Borra, Ramaswamy and Kota",Hyderabad,Mexican
+1376,Devan PLC,Guwahati,Mexican
+3969,Mandal-Dixit,Nagpur,North Indian
+4063,"Mani, Walla and Bakshi",Ahmedabad,South Indian
+4446,Manda-Jayaraman,Indore,Japanese
+3558,Sidhu Group,Mumbai,Mexican
+965,Dani-Mahal,Bhopal,North Indian
+180,Kata and Sons,Kolkata,Chinese
+3699,Badal-Wadhwa,Nagpur,North Indian
+3822,Khare-Acharya,Kolkata,Japanese
+4879,Bhatia PLC,Hyderabad,Mexican
+3900,Tak Group,Ahmedabad,Mexican
+4488,Mane-Bala,Bhopal,South Indian
+3239,Sankaran Inc,Ranchi,Chinese
+2975,Hegde-Sundaram,Kolkata,South Indian
+3581,Vyas LLC,Indore,North Indian
+2888,Mallick-Banerjee,Patna,Mexican
+2576,Devan PLC,Chennai,Chinese
+1420,Chauhan-Vyas,Delhi,Japanese
+3908,"Rout, Gaba and Rama",Chandigarh,Mughlai
+4674,Shanker-Sachdev,Lucknow,Japanese
+4903,Amble-Kashyap,Chandigarh,North Indian
+1861,Bhatt Group,Chandigarh,Italian
+9,Thaman-Ahluwalia,Chennai,Italian
+2895,Dhaliwal PLC,Nagpur,Japanese
+2848,Borah Group,Hyderabad,Chinese
+3665,Ghose-Ahluwalia,Ranchi,Bakery
+145,Bawa LLC,Nagpur,Italian
+2105,"Hora, Kapadia and Sabharwal",Lucknow,Fast Food
+3144,Sekhon-Gala,Vadodara,South Indian
+842,"Bali, Jain and Bhattacharyya",Indore,Bakery
+1129,Dey-Gopal,Indore,Japanese
+152,"Ranganathan, Sachdeva and Maharaj",Chennai,Mughlai
+3592,"Batta, Dada and Cheema",Indore,South Indian
+1053,Dara-Chander,Jaipur,South Indian
+1591,Sami-Barad,Bhopal,Bakery
+3009,Atwal-Zachariah,Guwahati,Chinese
+2030,"Kalla, Kashyap and Contractor",Indore,South Indian
+3419,Seshadri-Shankar,Kolkata,Fast Food
+1808,Dugar LLC,Guwahati,Mughlai
+2697,Swaminathan LLC,Nagpur,South Indian
+3040,"Kaur, Lanka and Deo",Indore,Mexican
+473,Roy Ltd,Patna,Bakery
+3290,Sachdev-Saha,Lucknow,Japanese
+4075,Sharaf and Sons,Pune,Chinese
+3497,"Borah, Mannan and Maharaj",Kolkata,South Indian
+280,Subramaniam LLC,Kolkata,Fast Food
+1742,"Khanna, Bera and Sibal",Kolkata,Japanese
+4625,Warrior-Dhaliwal,Surat,Mexican
+2887,Wable and Sons,Indore,North Indian
+1942,"Bedi, Sankar and Sagar",Indore,Fast Food
+101,Apte Group,Patna,Chinese
+2805,Vora-Sachdeva,Lucknow,Bakery
+3571,"Bal, Balan and Khatri",Ranchi,Mexican
+3685,Anne-Rajan,Ahmedabad,Mughlai
+3662,Khare LLC,Nagpur,South Indian
+531,Chauhan-Dar,Surat,North Indian
+1887,Kalla-Hari,Surat,Mughlai
+682,Balay-Bedi,Vadodara,South Indian
+3795,"Shetty, Mandal and Edwin",Bangalore,Japanese
+3945,Kala LLC,Pune,Fast Food
+4667,Buch-Vyas,Patna,Chinese
+2019,Chowdhury and Sons,Thiruvananthapuram,Chinese
+1097,"Tata, Amble and Raman",Indore,North Indian
+830,Chaudhuri-Kaul,Thiruvananthapuram,North Indian
+2806,"Khatri, Edwin and Ramachandran",Bangalore,Chinese
+3830,"Kalla, Behl and Brar",Thiruvananthapuram,Fast Food
+4382,"Dugar, Sagar and Guha",Kolkata,Bakery
